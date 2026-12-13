@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T01:42:45.433525+00:00",
+  "generated_at_utc": "2026-12-13T02:11:31.707918+00:00",
   "requested_history_years": 5,
   "timeframes": [
     "1D",
@@ -28,28 +28,28 @@
       "data": {
         "symbol": "BTCUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -68,28 +68,28 @@
       "data": {
         "symbol": "ETHUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -108,32 +108,32 @@
       "data": {
         "symbol": "SOLUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43679,
+        "bars": 43678,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 2
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
-      "eligible_variants": 1,
+      "eligible_variants": 2,
       "selection_policy": "train+validation only; TEST not used for hyperparameter selection",
       "cost_model": {
         "taker_plus_slippage_each_side": 0.00075,
@@ -150,65 +150,32 @@
         "rr": 4.0,
         "max_hold": 48
       },
-      "selection_score": 0.2384,
+      "selection_score": 0.3023,
       "train": {
-        "trades": 368,
-        "win_rate": 26.63,
-        "expectancy_r": 0.1012,
-        "net_r": 37.254,
-        "profit_factor": 1.123,
+        "trades": 369,
+        "win_rate": 26.56,
+        "expectancy_r": 0.0978,
+        "net_r": 36.079,
+        "profit_factor": 1.119,
         "max_dd_r": 24.922
       },
       "validation": {
-        "trades": 124,
-        "win_rate": 25.81,
-        "expectancy_r": 0.0991,
-        "net_r": 12.285,
-        "profit_factor": 1.119,
+        "trades": 127,
+        "win_rate": 25.98,
+        "expectancy_r": 0.1092,
+        "net_r": 13.866,
+        "profit_factor": 1.131,
         "max_dd_r": 15.534
       },
       "test": {
-        "trades": 120,
-        "win_rate": 25.0,
-        "expectancy_r": 0.0419,
-        "net_r": 5.023,
-        "profit_factor": 1.047,
+        "trades": 119,
+        "win_rate": 26.05,
+        "expectancy_r": 0.0945,
+        "net_r": 11.249,
+        "profit_factor": 1.108,
         "max_dd_r": 24.649
       },
       "recent_test_trades": [
-        {
-          "time": "2026-11-09T03:00:00+00:00",
-          "exit": "2026-11-10T13:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 87.43,
-          "sl": 88.38428571,
-          "tp": 83.61285714,
-          "exit_price": 83.61285714,
-          "exit_reason": "TP",
-          "net_r": 3.865573
-        },
-        {
-          "time": "2026-11-10T19:00:00+00:00",
-          "exit": "2026-11-11T01:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 82.9,
-          "sl": 83.88971429,
-          "tp": 78.94114286,
-          "exit_price": 83.88971429,
-          "exit_reason": "SL",
-          "net_r": -1.126392
-        },
-        {
-          "time": "2026-11-13T20:00:00+00:00",
-          "exit": "2026-11-13T23:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 79.97,
-          "sl": 80.65457143,
-          "tp": 77.23171429,
-          "exit_price": 77.23171429,
-          "exit_reason": "TP",
-          "net_r": 3.827774
-        },
         {
           "time": "2026-11-14T00:00:00+00:00",
           "exit": "2026-11-14T14:00:00+00:00",
@@ -285,6 +252,39 @@
           "exit_price": 68.26978571,
           "exit_reason": "SL",
           "net_r": -1.079267
+        },
+        {
+          "time": "2026-12-07T00:00:00+00:00",
+          "exit": "2026-12-07T02:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 60.74,
+          "sl": 61.57257143,
+          "tp": 57.40971429,
+          "exit_price": 61.57257143,
+          "exit_reason": "SL",
+          "net_r": -1.110182
+        },
+        {
+          "time": "2026-12-10T03:00:00+00:00",
+          "exit": "2026-12-10T23:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 60.79,
+          "sl": 61.57628571,
+          "tp": 57.64485714,
+          "exit_price": 57.64485714,
+          "exit_reason": "TP",
+          "net_r": 3.887031
+        },
+        {
+          "time": "2026-12-11T01:00:00+00:00",
+          "exit": "2026-12-11T14:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 58.37,
+          "sl": 58.95857143,
+          "tp": 56.01571429,
+          "exit_price": 56.01571429,
+          "exit_reason": "TP",
+          "net_r": 3.854242
         }
       ]
     },
@@ -293,12 +293,12 @@
       "data": {
         "symbol": "HYPEUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
         "observed_from": "2025-05-30T10:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
-        "years_available": 1.516,
-        "bars": 13286,
+        "observed_to": "2026-12-11T23:00:00+00:00",
+        "years_available": 1.535,
+        "bars": 13454,
         "missing_archive_files": 42,
         "errors": [],
         "large_gaps_over_3h": 0
@@ -306,15 +306,15 @@
       "splits": {
         "train": [
           "2025-05-30T10:00:00+00:00",
-          "2026-04-27T13:36:00+00:00"
+          "2026-05-01T18:24:00+00:00"
         ],
         "validation": [
-          "2026-04-27T13:36:00+00:00",
-          "2026-08-16T06:48:00+00:00"
+          "2026-05-01T18:24:00+00:00",
+          "2026-08-21T21:12:00+00:00"
         ],
         "test": [
-          "2026-08-16T06:48:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2026-08-21T21:12:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -333,28 +333,28 @@
       "data": {
         "symbol": "XRPUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43679,
+        "bars": 43678,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 2
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -373,28 +373,28 @@
       "data": {
         "symbol": "BNBUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -413,12 +413,12 @@
       "data": {
         "symbol": "SUIUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
         "observed_from": "2023-05-03T16:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
-        "years_available": 3.59,
-        "bars": 31472,
+        "observed_to": "2026-12-11T23:00:00+00:00",
+        "years_available": 3.609,
+        "bars": 31640,
         "missing_archive_files": 18,
         "errors": [],
         "large_gaps_over_3h": 0
@@ -426,15 +426,15 @@
       "splits": {
         "train": [
           "2023-05-03T16:00:00+00:00",
-          "2025-06-28T11:12:00+00:00"
+          "2025-07-02T16:00:00+00:00"
         ],
         "validation": [
-          "2025-06-28T11:12:00+00:00",
-          "2026-03-17T17:36:00+00:00"
+          "2025-07-02T16:00:00+00:00",
+          "2026-03-23T08:00:00+00:00"
         ],
         "test": [
-          "2026-03-17T17:36:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2026-03-23T08:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -453,28 +453,28 @@
       "data": {
         "symbol": "DOGEUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
@@ -493,32 +493,32 @@
       "data": {
         "symbol": "AVAXUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
-      "eligible_variants": 1,
+      "eligible_variants": 5,
       "selection_policy": "train+validation only; TEST not used for hyperparameter selection",
       "cost_model": {
         "taker_plus_slippage_each_side": 0.00075,
@@ -535,65 +535,32 @@
         "rr": 4.0,
         "max_hold": 48
       },
-      "selection_score": 0.1311,
+      "selection_score": 0.1236,
       "train": {
         "trades": 293,
         "win_rate": 28.33,
-        "expectancy_r": 0.0827,
-        "net_r": 24.233,
+        "expectancy_r": 0.0826,
+        "net_r": 24.213,
         "profit_factor": 1.108,
         "max_dd_r": 18.984
       },
       "validation": {
         "trades": 88,
         "win_rate": 26.14,
-        "expectancy_r": 0.0898,
-        "net_r": 7.9,
-        "profit_factor": 1.118,
+        "expectancy_r": 0.0886,
+        "net_r": 7.797,
+        "profit_factor": 1.116,
         "max_dd_r": 17.472
       },
       "test": {
-        "trades": 112,
-        "win_rate": 26.79,
-        "expectancy_r": -0.0509,
-        "net_r": -5.704,
-        "profit_factor": 0.938,
-        "max_dd_r": 24.358
+        "trades": 113,
+        "win_rate": 27.43,
+        "expectancy_r": -0.0441,
+        "net_r": -4.985,
+        "profit_factor": 0.946,
+        "max_dd_r": 24.182
       },
       "recent_test_trades": [
-        {
-          "time": "2026-11-13T02:00:00+00:00",
-          "exit": "2026-11-13T10:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 8.239,
-          "sl": 8.40117143,
-          "tp": 7.59031429,
-          "exit_price": 8.40117143,
-          "exit_reason": "SL",
-          "net_r": -1.076956
-        },
-        {
-          "time": "2026-11-14T00:00:00+00:00",
-          "exit": "2026-11-14T14:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 8.229,
-          "sl": 8.3759,
-          "tp": 7.6414,
-          "exit_price": 7.6414,
-          "exit_reason": "TP",
-          "net_r": 3.918973
-        },
-        {
-          "time": "2026-11-15T06:00:00+00:00",
-          "exit": "2026-11-17T06:00:00+00:00",
-          "direction": "SHORT",
-          "entry": 7.218,
-          "sl": 7.4429,
-          "tp": 6.3184,
-          "exit_price": 7.187,
-          "exit_reason": "TIME",
-          "net_r": 0.089801
-        },
         {
           "time": "2026-11-18T06:00:00+00:00",
           "exit": "2026-11-20T06:00:00+00:00",
@@ -670,6 +637,39 @@
           "exit_price": 6.25605,
           "exit_reason": "SL",
           "net_r": -1.04786
+        },
+        {
+          "time": "2026-12-05T05:00:00+00:00",
+          "exit": "2026-12-06T12:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 5.415,
+          "sl": 5.67982857,
+          "tp": 4.35568571,
+          "exit_price": 5.67982857,
+          "exit_reason": "SL",
+          "net_r": -1.031421
+        },
+        {
+          "time": "2026-12-07T00:00:00+00:00",
+          "exit": "2026-12-07T02:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 5.653,
+          "sl": 5.75867143,
+          "tp": 5.23031429,
+          "exit_price": 5.75867143,
+          "exit_reason": "SL",
+          "net_r": -1.080994
+        },
+        {
+          "time": "2026-12-09T21:00:00+00:00",
+          "exit": "2026-12-11T21:00:00+00:00",
+          "direction": "SHORT",
+          "entry": 5.75,
+          "sl": 5.8657,
+          "tp": 5.2872,
+          "exit_price": 5.67,
+          "exit_reason": "TIME",
+          "net_r": 0.617416
         }
       ]
     },
@@ -678,28 +678,28 @@
       "data": {
         "symbol": "LINKUSDT",
         "source": "Binance USD-M Futures historical 1h archives",
-        "requested_from": "2021-12-06T01:00:00+00:00",
-        "requested_to": "2026-12-06T01:00:00+00:00",
-        "observed_from": "2021-12-06T01:00:00+00:00",
-        "observed_to": "2026-12-04T23:00:00+00:00",
+        "requested_from": "2021-12-13T02:00:00+00:00",
+        "requested_to": "2026-12-13T02:00:00+00:00",
+        "observed_from": "2021-12-13T02:00:00+00:00",
+        "observed_to": "2026-12-11T23:00:00+00:00",
         "years_available": 4.996,
-        "bars": 43799,
+        "bars": 43798,
         "missing_archive_files": 1,
         "errors": [],
         "large_gaps_over_3h": 0
       },
       "splits": {
         "train": [
-          "2021-12-06T01:00:00+00:00",
-          "2024-12-05T00:00:00+00:00"
+          "2021-12-13T02:00:00+00:00",
+          "2024-12-12T00:00:00+00:00"
         ],
         "validation": [
-          "2024-12-05T00:00:00+00:00",
-          "2025-12-05T00:00:00+00:00"
+          "2024-12-12T00:00:00+00:00",
+          "2025-12-12T00:00:00+00:00"
         ],
         "test": [
-          "2025-12-05T00:00:00+00:00",
-          "2026-12-05T00:00:00+00:00"
+          "2025-12-12T00:00:00+00:00",
+          "2026-12-12T00:00:00+00:00"
         ]
       },
       "tested_variants": 48,
